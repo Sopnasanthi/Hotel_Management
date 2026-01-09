@@ -1,0 +1,3 @@
+BookingId,RoomId,GuestName,CheckIn,ChekOut,TotalAmount,Status
+BK001,R201,Alice Brown,2026-01-05,2026-01-18,9000,CONFIRMED
+BK002,R102,Chrlie Davis,2026-01-20,2026-01-23,4500,CheckIn
